@@ -20,5 +20,9 @@ public class CommonGround implements ClientModInitializer {
 		CommonGroundConfig config = CommonGroundConfig.get();
 		LOGGER.info("[CommonGround] Shared saves folder: {}", config.savesDir());
 		debug("Verbose logging on; blockNewerVersions={}", config.blockNewerVersions);
+		if (Boolean.getBoolean("commonground.audit")) { // dev check: load every mixin target now, so a bad target fails at startup
+			org.spongepowered.asm.mixin.MixinEnvironment.getCurrentEnvironment().audit();
+			LOGGER.info("[CommonGround] Mixin audit passed");
+		}
 	}
 }

@@ -20,6 +20,9 @@
 			"dev.astro.commonground.ui.CommonGroundModMenu"
 		]
 	},
+	"mixins": [
+		"commonground.mixins.json"
+	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.3",

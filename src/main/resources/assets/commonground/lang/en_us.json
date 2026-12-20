@@ -6,5 +6,21 @@
 	"commonground.config.blockNewerVersions": "Block newer-version worlds",
 	"commonground.config.blockNewerVersions.tooltip": "Refuse to open a shared world last played on a newer Minecraft version. Vanilla only warns.",
 	"commonground.config.verboseLogging": "Verbose logging",
-	"commonground.config.verboseLogging.tooltip": "Write extra [CommonGround] lines to latest.log for debugging."
+	"commonground.config.verboseLogging.tooltip": "Write extra [CommonGround] lines to latest.log for debugging.",
+	"commonground.tag.shared": "Shared",
+	"commonground.create.shared": "Shared folder",
+	"commonground.create.shared.tooltip": "Save this world in the shared folder (%s) so every instance pointing there can play it.",
+	"commonground.button.toShared": "To shared...",
+	"commonground.transfer.title": "Put world in the shared folder",
+	"commonground.transfer.question": "What should happen to \"%s\"?",
+	"commonground.transfer.copy": "Copy",
+	"commonground.transfer.copy.tooltip": "Keep this world here and put a separate copy in the shared folder. The two will not stay in sync.",
+	"commonground.transfer.move": "Move",
+	"commonground.transfer.move.tooltip": "Copy to the shared folder, check every file, then delete the original here.",
+	"commonground.transfer.copying": "Copying world to the shared folder...",
+	"commonground.transfer.moving": "Moving world to the shared folder...",
+	"commonground.transfer.failed": "Could not put the world in the shared folder",
+	"commonground.collision.title": "Name already taken",
+	"commonground.collision.message": "The shared folder already has a world folder named \"%s\". Nothing will be overwritten. Keep both by naming this one \"%s\"?",
+	"commonground.collision.keepBoth": "Keep both as \"%s\""
 }

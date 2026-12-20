@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "dev.astro.commonground.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CreateWorldGameTabMixin",
+		"LevelDirectoryMixin",
+		"LevelStorageAccessMixin",
+		"LevelStorageSourceMixin",
+		"SelectWorldScreenMixin",
+		"WorldCreationUiStateMixin",
+		"WorldListEntryMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
