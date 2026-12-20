@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+### Changed
+- New mod icon, shown in Mod Menu.
+
 ## 0.1.0 — first release (Minecraft 26.3)
 
 ### Added
