@@ -11,6 +11,7 @@
 		"sources": "https://github.com/ItsAstroDude/common-ground"
 	},
 	"license": "CC0-1.0",
+	"icon": "assets/commonground/icon.png",
 	"environment": "client",
 	"entrypoints": {
 		"client": [
