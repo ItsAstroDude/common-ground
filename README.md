@@ -28,3 +28,5 @@ Make two Fabric 26.3 profiles in your launcher and put the jar in both `mods` fo
 $env:JAVA_HOME = 'C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot'
 .\gradlew.bat build
 ```
+
+See [CHANGELOG.md](CHANGELOG.md) for releases.
