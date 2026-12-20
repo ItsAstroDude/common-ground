@@ -1,0 +1,58 @@
+# Builds the mod jar on a GitHub-hosted runner and, on a `v*` tag, publishes it as a
+# release. The jar uploaded to Modrinth is this release's jar, unmodified, so anyone can
+# check that it came from the tagged source.
+
+name: Release mod jar
+permissions:
+  contents: write
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Build
+        run: |
+          chmod +x gradlew
+          ./gradlew build --no-daemon
+
+      - name: Hash the jar
+        run: |
+          cd build/libs
+          jar=$(ls commonground-*.jar | grep -v -- '-sources.jar')
+          sha256sum "$jar" | tee "$jar.sha256"
+          {
+            echo "### Hashes"
+            echo '```'
+            echo "jar  $(cut -d' ' -f1 "$jar.sha256")  $jar"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: commonground-jar
+          path: build/libs/*
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/libs/commonground-*.jar
+            build/libs/commonground-*.jar.sha256

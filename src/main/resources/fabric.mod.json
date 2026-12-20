@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "commonground",
+	"version": "${version}",
+	"name": "Common Ground",
+	"description": "Share singleplayer worlds between launcher instances, safely.",
+	"authors": [
+		"ItsAstroDude"
+	],
+	"contact": {
+		"sources": "https://github.com/ItsAstroDude/common-ground"
+	},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.astro.commonground.CommonGround"
+		],
+		"modmenu": [
+			"dev.astro.commonground.ui.CommonGroundModMenu"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	}
+}

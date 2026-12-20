@@ -1,0 +1,10 @@
+{
+	"commonground.config.title": "Common Ground",
+	"commonground.config.category": "General",
+	"commonground.config.sharedPath": "Shared saves folder",
+	"commonground.config.sharedPath.tooltip": "Worlds in this folder show up in every instance that points here. Restart the game after changing it.",
+	"commonground.config.blockNewerVersions": "Block newer-version worlds",
+	"commonground.config.blockNewerVersions.tooltip": "Refuse to open a shared world last played on a newer Minecraft version. Vanilla only warns.",
+	"commonground.config.verboseLogging": "Verbose logging",
+	"commonground.config.verboseLogging.tooltip": "Write extra [CommonGround] lines to latest.log for debugging."
+}
