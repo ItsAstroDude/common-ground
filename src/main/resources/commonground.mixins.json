@@ -7,9 +7,11 @@
 		"LevelDirectoryMixin",
 		"LevelStorageAccessMixin",
 		"LevelStorageSourceMixin",
+		"MinecraftServerMixin",
 		"SelectWorldScreenMixin",
 		"WorldCreationUiStateMixin",
-		"WorldListEntryMixin"
+		"WorldListEntryMixin",
+		"WorldOpenFlowsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

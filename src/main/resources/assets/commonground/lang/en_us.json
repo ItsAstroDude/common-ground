@@ -22,5 +22,11 @@
 	"commonground.transfer.failed": "Could not put the world in the shared folder",
 	"commonground.collision.title": "Name already taken",
 	"commonground.collision.message": "The shared folder already has a world folder named \"%s\". Nothing will be overwritten. Keep both by naming this one \"%s\"?",
-	"commonground.collision.keepBoth": "Keep both as \"%s\""
+	"commonground.collision.keepBoth": "Keep both as \"%s\"",
+	"commonground.missing.title": "Missing mods",
+	"commonground.missing.message": "\"%s\" was last saved with these mods, which this instance doesn't have:\n\n%s\n\nOpening it without them can delete their blocks, items and creatures for good.",
+	"commonground.missing.open": "Back up & open anyway",
+	"commonground.missing.backupFailed": "Could not back up the world, so it was not opened",
+	"commonground.newer.title": "World is from a newer version",
+	"commonground.newer.message": "This shared world was last played on %s, which is newer than this game (%s). Opening it here could break it, so Common Ground blocks it. Play it on the newer version, or turn off \"Block newer-version worlds\" in the config."
 }
